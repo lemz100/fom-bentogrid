@@ -1,0 +1,413 @@
+@font-face {
+    font-family: DM Sans Medium;
+    src: url(./assets/fonts/static/DMSans-Medium.ttf);
+}
+@font-face {
+    font-family: DM Sans Regular;
+    src: url(./assets/fonts/static/DMSans-Regular.ttf)
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, html {
+    min-height: 100vh;
+}
+body {
+    background-color: #F6F5F6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+img {
+    display: block;
+    max-inline-size: 100%;
+}
+
+:root {
+    --purple500: #7551DC;
+    --purple100: #DBD1FC;
+    --yellow500: #FFCC6A;
+    --yellow100: #F9EEE2;
+    --black: #121212;
+    --white: #FFFFFF;
+}
+
+.tp1 {
+    font-family: DM Sans Medium;
+    font-size: 46px;
+    line-height: 42px;
+    letter-spacing: -1.8px;
+}
+.tp2 {
+    font-family: DM Sans Medium;
+    font-size: 32px;
+    line-height: 28px;
+    letter-spacing: -2px;
+}
+.tp3 {
+    font-family: DM Sans Medium;
+    font-size: 26px;
+    line-height: 24px;
+    letter-spacing: -1.5px;
+}
+.tp4 {
+    font-family: DM Sans Regular;
+    line-height: 20px;
+    font-size: 18px;
+}
+
+.gold {
+    color: var(--yellow500);
+}
+.italic {
+    font-style: italic;
+}
+.purple {
+    color: var(--purple500);
+}
+
+main {
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    place-self: center;
+}
+
+.cont1 {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.content-sm {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 2.5rem 2rem;
+    color: white;
+    background-color: var(--purple500);
+}
+.content-sm .reviews {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.reviews img {
+    height: 32px;
+}
+.content-sm .desc {
+    text-align: center;
+    max-width: 8ch;
+}
+.content-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    color: black;
+}
+.content-inner .manage {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    gap: 1rem;
+    background-color: white;
+    overflow: hidden;
+}
+.manage img {
+    height: 66px;
+}
+
+.content-inner .maintain {
+    border-radius: 10px;
+    padding-inline: 1rem;
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+    background-color: var(--yellow500);
+}
+.maintain img {
+    height: 157px;
+    width: 208px;
+}
+
+.content-schedule {
+    border-radius: 10px;
+    text-align: center;
+    background-color: var(--purple100);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem;
+    color: black;
+    align-items: center;
+}
+.content-schedule img {
+    height: 272px;
+    width: 308px;
+}
+.cont2 {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.content-grow {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    padding: 1.5rem;
+    align-items: center;
+    color: white;
+    text-align: center;
+    background-color: var(--purple500);
+}
+.content-grow .text {
+    max-width: 10ch;
+}
+.content-grow img {
+    height: 200px;
+    width: 228px;
+}
+.content-56 {
+    border-radius: 10px;
+    align-items: flex-start;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: white;
+    color: black;
+}
+.content-56 .title {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+}
+.content-56 img {
+    height: 66px;
+    width: 178px;
+}
+.cont3 {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.create {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+    gap: 1.5rem;
+    color: black;
+    background-color: var(--yellow100);
+}
+.create img {
+    width: 190px;
+    height: 90px;
+}
+.ai {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    color: black;
+    background-color: var(--yellow500);
+}
+.ai img {
+    width: 220px;
+    height: 221px;
+}
+
+@media screen and (min-width: 768px) {
+    img {
+        max-inline-size: none;
+    }
+    main {
+        margin-top: 3.25rem;
+        margin-bottom: 4.68rem;
+    }
+    .tp1 {
+    font-family: DM Sans Medium;
+    font-size: 54px;
+    line-height: 48px;
+    letter-spacing: -2.2px;
+    }
+    .tp2 {
+        font-family: DM Sans Medium;
+        font-size: 36px;
+        line-height: 30px;
+        letter-spacing: -2.2px;
+    }
+    .tp3 {
+        font-family: DM Sans Medium;
+        font-size: 28px;
+        line-height: 26px;
+        letter-spacing: -1.7px;
+    }
+    .content-sm {
+        padding: 2rem;
+    }
+    .content-inner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: center;
+    }
+    .content-inner .manage {
+        padding: 1.5rem;
+        justify-content: space-between;
+    }
+    .content-inner .maintain {
+        padding-inline: 1.5rem;
+        padding-top: 1.5rem;
+    }
+    .maintain img {
+        align-self: flex-start;
+    }
+    .maintain .text {
+        max-width: 16ch;
+    }
+    .manage img {
+        width: 316px;
+        align-self: center;
+    }
+    .content-schedule img {
+        width: auto;
+    }
+    .content-schedule .text2 {
+        max-width: 28ch;
+    }
+    .content-grow {
+        flex-direction: row;
+        justify-content: center;
+    }
+    .content-grow .text {
+        text-align: left;
+    }
+    .content-56 {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .cont3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .create {
+        padding: 1.5rem;
+        justify-content: center;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .tp1 {
+        font-family: DM Sans Medium;
+        font-size: 62px;
+        line-height: 58px;
+        letter-spacing: -3px;
+    }
+    .tp2 {
+        font-family: DM Sans Medium;
+        font-size: 40px;
+        line-height: 36px;
+        letter-spacing: -2px;
+    }
+    .tp3 {
+        font-family: DM Sans Medium;
+        font-size: 32px;
+        line-height: 28px;
+        letter-spacing: -2px;
+    }
+    main {
+        margin-top: 5.2rem;
+        margin-bottom: 4rem;
+        width: min-content;
+        display: grid;
+        grid-template-areas: 
+            "create sm sm schedule"
+            "create inner inner schedule"
+            "ai inner inner schedule"
+            "ai c56 grow grow";
+    }
+    .cont1, .cont2, .cont3 {
+        display: contents;
+    }
+    .content-schedule {
+        grid-area: schedule;
+        width: 256px;
+        height: 603px;
+        overflow: hidden;
+    }
+    .content-schedule img {
+        width: 357px;
+        height: 318px;
+        align-self: flex-start;
+    }
+    .content-schedule p {
+        text-align: left;
+    }
+
+    .content-inner {
+        grid-area: inner;
+        height: min-content;
+        width: min-content;
+    }
+    .content-inner .manage, .content-inner .maintain {
+        width: 256px;
+        height: 247px;
+        overflow: hidden;
+        align-items: flex-start;
+    }
+    .maintain img {
+        margin-top: 1rem;
+    }
+    .manage img {
+        align-self: flex-start;
+    }
+    .content-grow {
+        grid-area: grow;
+        width: 544px;
+        height: 246px;
+        justify-content: space-between;
+    }
+    .content-56 {
+        grid-area: c56;
+        flex-direction: column;
+        width: 256px;
+        height: 246px;
+    }
+    .create {
+        grid-area: create;
+        padding: 2rem;
+        width: 256px;
+        height: 415px;
+    }
+    .ai {
+        grid-area: ai;
+        width: 256px;
+        height: 434px;
+        justify-content: space-between;
+    }
+    .content-sm {
+        grid-area: sm;
+        width: 544px;
+        height: 324px;
+        justify-content: center;
+    }
+}
